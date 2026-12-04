@@ -1,0 +1,8 @@
+.git
+.github
+node_modules
+test
+data
+demo
+shortlist.md
+filters.json

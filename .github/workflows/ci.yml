@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build --tag job-feed-shortlist .
+      - name: Tests inside the image
+        run: docker run --rm --entrypoint node --volume "$PWD/test:/app/test:ro" job-feed-shortlist --test
+      - name: Smoke run of score
+        run: |
+          mkdir -p work
+          cp filters.example.json work/filters.json
+          docker run --rm --user "$(id -u):$(id -g)" --volume "$PWD/work:/data" job-feed-shortlist score --root /data
+          grep -q '^# Вакансії: короткий список' work/shortlist.md

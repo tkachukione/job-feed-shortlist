@@ -1,0 +1,17 @@
+{
+  "name": "job-feed-shortlist",
+  "version": "0.1.0",
+  "description": "Reads the Djinni and DOU job RSS feeds and writes a ranked front-end shortlist, every accept and exclude with a reason.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "job-feed-shortlist": "./jobs.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

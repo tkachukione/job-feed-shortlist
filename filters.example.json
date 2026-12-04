@@ -1,0 +1,67 @@
+{
+  "minScore": 5,
+  "maxAgeDays": 14,
+  "salaryFloorUsd": null,
+  "stopList": [],
+  "requireRemote": false,
+  "weights": {
+    "lead": 3,
+    "senior": 2,
+    "frontEndTitle": 2,
+    "react": 2,
+    "typescript": 1,
+    "remote": 1,
+    "salary": 1
+  },
+  "levelWords": {
+    "lead": [
+      "lead",
+      "team lead",
+      "tech lead",
+      "лід",
+      "тімлід",
+      "техлід"
+    ],
+    "senior": [
+      "senior",
+      "sr",
+      "сеньйор",
+      "синьйор",
+      "старший"
+    ],
+    "low": [
+      "junior",
+      "middle",
+      "intern",
+      "trainee",
+      "джуніор",
+      "джун",
+      "молодший",
+      "мідл",
+      "стажер",
+      "стажист",
+      "інтерн"
+    ]
+  },
+  "frontEndWords": [
+    "front-end",
+    "front end",
+    "frontend",
+    "фронтенд",
+    "фронт-енд",
+    "react",
+    "vue",
+    "vue.js",
+    "vuejs",
+    "angular",
+    "next.js"
+  ],
+  "frontEndCategories": [
+    "React.js",
+    "JavaScript",
+    "Angular",
+    "Vue.js",
+    "Markup",
+    "Front End"
+  ]
+}
